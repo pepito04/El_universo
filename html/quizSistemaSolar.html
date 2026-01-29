@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/estilosQuiz.css">
+    <title>Quiz Sistema Solar</title>
+</head>
+<body>
+    <script src="../js/quiz.js"></script>
+    <article>
+    <h1>QUIZ SOBRE EL UNIVERSO</h1>
+    <h3>Bienvenido al QUIZ UNIVERSAL. En este apartado le haremos 5 preguntas sobre <a href="sistema solar.html">El Sistema Solar</a></h3>
+    <h3>Las respuestas correctas suman 10 puntos y las incorrectas o no respondidas restan 2 puntos</h3></article>
+    <div id="pregunta1">
+    <form>
+        <h4><strong>PREGUNTA 1: </strong>¿Cuál es la edad del SS?</h4>
+        <input type="radio" id="indexOP1" value="1" name="P1" onclick="respuestaI(0,this)">
+        <label for="indexOP1" class="false"> 19 millones de años</label><br><br>
+        <input type="radio" id="indexOP2" value="2" name="P1" onclick="respuestaI(0,this)">
+        <label for="indexOP2" class="true">4570 millones de años</label><br><br>
+        <input type="radio" id="indexOP3" value="3" name="P1" onclick="respuestaI(0,this)">
+        <label for="indexOP3" class="false"> 3560 millones de años</label><br><br>
+    </form>
+</div>
+<div id="pregunta2">
+    <form>
+        <h4><strong>PREGUNTA 2 </strong>Aproximadamente, ¿cuántos satélites naturales tiene el Sistema Solar?</h4>
+        <input type="radio" id="indexOP4" value="1" name="P2" onclick="respuestaI(1,this)">
+        <label for="indexOP4" class="true">400</label><br><br>
+        <input type="radio" id="indexOP5" value="2" name="P2" onclick="respuestaI(1,this)">
+        <label for="indexOP5" class="false">350</label><br><br>
+        <input type="radio" id="indexOP6" value="3" name="P2" onclick="respuestaI(1,this)">
+        <label for="indexOP6" class="false">200</label><br><br>
+    </form>
+</div>
+<div id="pregunta3">
+    <form>
+        <h4><strong>PREGUNTA 3 </strong>¿Cuál es la distancia hasta el centro de la vía lactea?</h4>
+        <input type="radio" id="indexOP7" value="1" name="P3" onclick="respuestaI(2,this)">
+        <label for="indexOP7" class="false">20000 años luz </label><br><br>
+        <input type="radio" id="indexOP8" value="2" name="P3" onclick="respuestaI(2,this)">
+        <label for="indexOP8" class="false">3151 años luz</label><br><br>
+        <input type="radio" id="indexOP9" value="3" name="P3" onclick="respuestaI(2,this)">
+        <label for="indexOP9" class="true">27500 años luz</label><br><br>
+    </form>
+</div>
+<div id="pregunta4">
+    <form>
+        <h4><strong>PREGUNTA 4 </strong>Teniendo en cuenta que: 1 UA (unidad astronómica) = 150 millones de km, ¿Cuál es el tamaño del SS? </h4>
+        <input type="radio" id="indexOP10" value="1" name="P4" onclick="respuestaI(3,this)">
+        <label for="indexOP10" class="false">200 UA</label><br><br>
+        <input type="radio" id="indexOP11" value="2" name="P4" onclick="respuestaI(3,this)">
+        <label for="indexOP11" class="false">160 UA</label><br><br>
+        <input type="radio" id="indexOP12" value="3" name="P4" onclick="respuestaI(3,this)">
+        <label for="indexOP12" class="true">120 UA</label><br><br>
+    </form>
+</div>
+<div id="pregunta5">
+    <form>
+        <h4><strong>PREGUNTA 5 </strong> ¿Cuál es el planeta más grande del sistema solar? </h4>
+        <input type="radio" id="indexOP13" value="1" name="P5" onclick="respuestaI(4,this)">
+        <label for="indexOP13" class="true">Júpiter</label><br><br>
+        <input type="radio" id="indexOP14" value="2" name="P5" onclick="respuestaI(4,this)">
+        <label for="indexOP14" class="false">Saturno</label><br><br>
+        <input type="radio" id="indexOP15" value="3" name="P5" onclick="respuestaI(4,this)">
+        <label for="indexOP15" class="false">La tierra</label><br><br>
+    </form>
+</div><section>
+<p><b>RESULTADO FINAL: </b><span id="resultado"></span></p>
+<button onclick="corregirSS()">CORREGIR</button>
+<button onclick="quizAN()">SIGUIENTE</button>
+<button onclick="pagPrincipal()">VOLVER</button>
+</section>
+</body>
+</html>

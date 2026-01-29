@@ -1,0 +1,226 @@
+body{
+    background:fixed;
+    background-image: url(../imagenes/fondo.jpg);
+    background-size: 100%;
+}
+
+.article{
+    color: white;
+    background-color: rgb(0, 0, 0);
+    padding: 0.625em;
+    border: solid rgb(147, 59, 0);
+    display: inline-block;
+    font-size: 1.188em;
+    font-family:fantasy;
+}
+
+h1{
+    text-align: center;
+    color: rgb(19, 0, 0);
+    text-shadow: 0 0 0.625em rgb(255, 172, 172);
+    font-family: fantasy;
+    font-size: 3.125em;
+}
+h2{
+    text-align: center;
+    color: rgb(129, 132, 191);
+    font-family: fantasy;
+    font-size: 1.563em ;
+    text-decoration: underline;
+}
+
+h3{
+    text-align: center;
+    font-size: 1.25em;
+    font-family: fantasy;
+}
+
+img{
+    padding: 0.625em;
+    margin: 0.625em;
+}
+
+ul{
+    list-style-type:none;
+}
+
+a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+.navegador{
+    text-align: center;
+    font-size: 1.25em;
+    margin: 0;
+    
+}
+
+.navegador2, .footer{
+    text-align: center;
+    background-color:rgb(98, 98, 98);
+}
+
+.navegador:hover{
+    background-color: white;
+}
+
+.separacion{
+    margin-top: 3.125em;
+}
+
+.enlacearticulos{
+    color: rgb(129, 132, 191);
+    text-decoration: none;
+}
+
+.enlace:hover{
+    color: white;
+}
+
+.flecha{
+    display:inline-block;
+    width: 3.125em;
+    height: 3.125em;
+    float: right;
+}
+
+.flecha:hover{
+    background-color: white;
+    
+}
+
+.boton{
+    background-color: gray;
+    text-align: center;
+}
+
+.textoC{
+    text-align: center;
+}
+
+.bajaM{
+    color: rgb(183, 189, 78);
+}
+
+.medianaM{
+    color: rgb(237, 156, 98);
+}
+
+.masivas{
+    color: rgb(235, 102, 53);
+}
+
+.hipermasivas{
+    color: rgb(172, 0, 0);
+}
+
+.rocosos{
+    font-family: serif;
+    color: rgb(145, 34, 34);
+}
+
+.gaseosos{
+    font-family: serif;
+    color: rgb(190, 151, 66);
+}
+
+.proxima{
+    padding-top: 6.25em;
+}
+
+.punto{
+    list-style-type: disc;
+}
+
+.tituloh3{
+    font-size: 1.563;
+    color: gray;
+}
+.tituloh32{
+    font-size: 1.875em;
+    color:rgb(176, 127, 176);
+}
+
+table{
+    border: solid 0.063em white;
+    color:darkgoldenrod;
+    padding: 0.625em;
+    margin: 0.625em;
+}
+
+td{
+    padding: 0.625em;
+}
+
+.contenedorCarrusel{
+    height: 18.75em;
+    overflow: hidden;
+}
+
+.itemCarrusel{
+    height: 100%;
+    position: relative;
+}
+
+.tarjetaCarrusel{
+    height: 100%;
+    padding: 0 3.75em 3.75em 3.75em;
+}
+
+.flechasCarrusel{
+    height: 100%;
+    position: absolute;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    color: rgb(254, 0, 0);
+}
+
+.fuentemercurio{
+    color: gray;
+}
+
+.fuentevenus{
+    color: rgb(185, 115, 4);
+}
+
+.fuentetierra{
+    color: rgb(76, 158, 225);
+}
+
+.fuentemarte{
+    color: rgb(203, 52, 41);
+}
+
+.fuentejupiter{
+    color: rgb(239, 155, 0);
+}
+
+.fuentesaturno{
+    color: rgb(186, 174, 115);
+}
+
+.fuenteurano{
+    color: rgb(185, 255, 255);
+}
+
+.fuenteneptuno{
+    color: rgb(89, 163, 188);
+}
+
+.encabezado{
+    text-align: center;
+}
+button{
+    height: 2em;
+    width: 6em;
+    margin: 1em;
+    background-color: rgb(192, 192, 192);
+}
+
+button:hover{
+    background-color:  rgb(129, 132, 191);
+}

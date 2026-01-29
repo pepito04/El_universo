@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/estilosQuiz.css">
+    <title>Quiz Planetas</title>
+</head>
+<body>
+    <script src="../js/quiz.js"></script>
+    <article>
+    <h1>QUIZ SOBRE EL UNIVERSO</h1>
+    <h3>Bienvenido al QUIZ UNIVERSAL. En este apartado le haremos 5 preguntas sobre <a href="planetas.html">Los Planetas</a></h3>
+    <h3>Las respuestas correctas suman 10 puntos y las incorrectas o no respondidas restan 2 puntos</h3>
+</article>
+    <div id="pregunta1">
+    <form>
+        <h4><strong>PREGUNTA 1: </strong>¿ Cuántos planetas tenemos en nuestro sistema solar?</h4>
+        <input type="radio" id="indexOP1" value="1" name="P1" onclick="respuestaI(0,this)">
+        <label for="indexOP1" class="false">9</label><br><br>
+        <input type="radio" id="indexOP2" value="2" name="P1" onclick="respuestaI(0,this)">
+        <label for="indexOP2" class="true">8</label><br><br>
+        <input type="radio" id="indexOP3" value="3" name="P1" onclick="respuestaI(0,this)">
+        <label for="indexOP3" class="false">7</label><br><br>
+    </form>
+</div>
+<div id="pregunta2">
+    <form>
+        <h4><strong>PREGUNTA 2 </strong>¿Cómo se clasifican los planetas?</h4>
+        <input type="radio" id="indexOP4" value="1" name="P2" onclick="respuestaI(1,this)">
+        <label for="indexOP4" class="true"> Rocosos y gaseosos</label><br><br>
+        <input type="radio" id="indexOP5" value="2" name="P2" onclick="respuestaI(1,this)">
+        <label for="indexOP5" class="false">Gigantes y enanos</label><br><br>
+        <input type="radio" id="indexOP6" value="3" name="P2" onclick="respuestaI(1,this)">
+        <label for="indexOP6" class="false">Férreos y con anillos </label><br><br>
+    </form>
+</div>
+<div id="pregunta3">
+    <form>
+        <h4><strong>PREGUNTA 3 </strong>¿Qué tipo de planeta es La Tierra?</h4>
+        <input type="radio" id="indexOP7" value="1" name="P3" onclick="respuestaI(2,this)">
+        <label for="indexOP7" class="true">Rocoso</label><br><br>
+        <input type="radio" id="indexOP8" value="2" name="P3" onclick="respuestaI(2,this)">
+        <label for="indexOP8" class="false"> Gigante</label><br><br>
+        <input type="radio" id="indexOP9" value="3" name="P3" onclick="respuestaI(2,this)">
+        <label for="indexOP9" class="false">Férreo</label><br><br>
+    </form>
+</div>
+<div id="pregunta4">
+    <form>
+        <h4><strong>PREGUNTA 4 </strong>¿Qué planeta enano era considerado un planeta anteriormente?</h4>
+        <input type="radio" id="indexOP10" value="1" name="P4" onclick="respuestaI(3,this)">
+        <label for="indexOP10" class="false">Ceres</label><br><br>
+        <input type="radio" id="indexOP11" value="2" name="P4" onclick="respuestaI(3,this)">
+        <label for="indexOP11" class="false">Haumea</label><br><br>
+        <input type="radio" id="indexOP12" value="3" name="P4" onclick="respuestaI(3,this)">
+        <label for="indexOP12" class="true">Plutón</label><br><br>
+    </form>
+</div>
+<div id="pregunta5">
+    <form>
+        <h4><strong>PREGUNTA 5 </strong>¿De qué están compuestos principalmente los planetas enanos?</h4>
+        <input type="radio" id="indexOP13" value="1" name="P5" onclick="respuestaI(4,this)">
+        <label for="indexOP13" class="false">Hierro y oxígeno</label><br><br>
+        <input type="radio" id="indexOP14" value="2" name="P5" onclick="respuestaI(4,this)">
+        <label for="indexOP14" class="true">Hidrógeno y metano</label><br><br>
+        <input type="radio" id="indexOP15" value="3" name="P5" onclick="respuestaI(4,this)">
+        <label for="indexOP15" class="false">De lo mismo que los demás planetas</label><br><br>
+    </form>
+</div>
+<section>
+<p><b>RESULTADO FINAL: </b><span id="resultado"></span></p>
+<button onclick="corregirP()">CORREGIR</button>
+<button onclick="quizA()">SIGUIENTE</button>
+<button onclick="pagPrincipal()">VOLVER</button>
+</section>
+</body>
+</html>

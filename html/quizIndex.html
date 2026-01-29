@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/estilosQuiz.css">
+    <title>Quiz index</title>
+</head>
+<body>
+    <script src="../js/quiz.js"></script>
+    <article>
+    <h1>QUIZ SOBRE EL UNIVERSO</h1>
+    <h3>Bienvenido al QUIZ UNIVERSAL. En este apartado le haremos 5 preguntas sobre <a href="index.html">El universo</a></h3>
+    <h3>Las respuestas correctas suman 10 puntos y las incorrectas o no respondidas restan 2 puntos</h3>
+    </article>
+    <div id="pregunta1" class="pregunta">
+    <form>
+        <h4><strong>PREGUNTA 1: </strong>¿Qué es el universo?:  </h4>
+        <input type="radio" id="indexOP1" value="1" name="P1" onclick="respuestaI(0,this)">
+        <label for="indexOP1" class="false"> Es subjetivo (mi universo es la programacion) </label><br><br>
+        <input type="radio" id="indexOP2" value="2" name="P1" onclick="respuestaI(0,this)">
+        <label for="indexOP2" class="true">Es el conjunto de todas las entidades físicamente detectables que interactúan entre ellas dentro del espacio-tiempo de acuerdo a leyes físicas bien definidas</label><br><br>
+        <input type="radio" id="indexOP3" value="3" name="P1" onclick="respuestaI(0,this)">
+        <label for="indexOP3" class="false">Es el conjunto de todas las cosas tangibles e intangibles</label><br><br>
+    </form>
+</div>
+<div id="pregunta2" class="pregunta">
+    <form>
+        <h4><strong>PREGUNTA 2 </strong>¿Cuál es la edad del universo?:</h4>
+        <input type="radio" id="indexOP4" value="1" name="P2" onclick="respuestaI(1,this)">
+        <label for="indexOP4" class="true"> 13800 millones de años </label><br><br>
+        <input type="radio" id="indexOP5" value="2" name="P2" onclick="respuestaI(1,this)">
+        <label for="indexOP5" class="false">10000 millones de años</label><br><br>
+        <input type="radio" id="indexOP6" value="3" name="P2" onclick="respuestaI(1,this)">
+        <label for="indexOP6" class="false">18600 mil años</label><br><br>
+    </form>
+</div>
+<div id="pregunta3" class="pregunta">
+    <form>
+        <h4><strong>PREGUNTA 3 </strong>¿Cuál es la superficie del universo?:</h4>
+        <input type="radio" id="indexOP7" value="1" name="P3" onclick="respuestaI(2,this)">
+        <label for="indexOP7" class="false">  No se puede medir su longitud </label><br><br>
+        <input type="radio" id="indexOP8" value="2" name="P3" onclick="respuestaI(2,this)">
+        <label for="indexOP8" class="true">93000 millones de años luz (aunque se cree que es infinito)</label><br><br>
+        <input type="radio" id="indexOP9" value="3" name="P3" onclick="respuestaI(2,this)">
+        <label for="indexOP9" class="false">Es infinito</label><br><br>
+    </form>
+</div>
+<div id="pregunta4" class="pregunta">
+    <form>
+        <h4><strong>PREGUNTA 4 </strong>¿Cuál es la masa del universo?: </h4>
+        <input type="radio" id="indexOP10" value="1" name="P4" onclick="respuestaI(3,this)">
+        <label for="indexOP10" class="false">El universo tiene una masa de 10 elevado a 50 Kg </label><br><br>
+        <input type="radio" id="indexOP11" value="2" name="P4" onclick="respuestaI(3,this)">
+        <label for="indexOP11" class="false"> El universo tiene una masa de 10 elevado a 69 Kg</label><br><br>
+        <input type="radio" id="indexOP12" value="3" name="P4" onclick="respuestaI(3,this)">
+        <label for="indexOP12" class="true">El universo tiene una masa de 10 elevado a 53 Kg</label><br><br>
+    </form>
+</div>
+<div id="pregunta5" class="pregunta">
+    <form>
+        <h4><strong>PREGUNTA 5 </strong>¿De que esta formado principalmente el universo?:</h4>
+        <input type="radio" id="indexOP13" value="1" name="P5" onclick="respuestaI(4,this)">
+        <label for="indexOP13" class="false">De helio, hierro y azufre. </label><br><br>
+        <input type="radio" id="indexOP14" value="2" name="P5" onclick="respuestaI(4,this)">
+        <label for="indexOP14" class="true">De energia oscura gran parte y el resto son materiales ordinarios (hidrogeno, helio, hierro,…)</label><br><br>
+        <input type="radio" id="indexOP15" value="3" name="P5" onclick="respuestaI(4,this)">
+        <label for="indexOP15" class="false">De planetas, galaxias, cometas, agujeros negros, formas de vida, …</label><br><br>
+    </form>
+</div>
+<section>
+<p><b>RESULTADO FINAL: </b><span id="resultado"></span></p>
+    <button onclick="corregirI()">CORREGIR</button>
+    <button onclick="quizE()">SIGUIENTE</button>
+    <button onclick="pagPrincipal()">VOLVER</button>
+</section>
+</body>
+</html>
