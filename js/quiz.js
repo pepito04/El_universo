@@ -1,5 +1,5 @@
 function quizI(){
-    window.location.href = "quizIndex.html";
+    window.location.href = "./html/quizIndex.html";
 }
 
 function quizE(){
